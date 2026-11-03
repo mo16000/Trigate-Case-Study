@@ -49,6 +49,14 @@ export default async function ChapterPage({ params }: Props) {
           className="chapter-content"
           aria-label={`${entry.title} case study`}
         >
+          {chapter === 'the-main-version' && (
+            <section className="chapter-summary" aria-labelledby="chapter-summary-title">
+              <h2 id="chapter-summary-title">Chapter summary</h2>
+              <p>Scaled from a rigid MVP prototype into an enterprise multi-role SaaS, Chapter 02 highlights how I restructured Trigate’s information architecture around four distinct user groups: startup teams, innovation institutes, coaches, and administrators.</p>
+              <p>When early B2B sales stagnated, targeted customer discovery revealed that enterprise clients rejected third-party data hosting and rigid workflows. In response, I architected a dynamic, step-by-step Modular Program Builder and introduced a high-tier White-Label Model that granted institutions complete data sovereignty, custom domains, and standalone brand identity control.</p>
+              <p>This strategic product pivot eliminated our largest sales bottlenecks, successfully growing active institutional clients from 22 to 42, expanding managed programs to 60, and scaling the total user base from 1,600 to over 7,000 active startup founders.</p>
+            </section>
+          )}
           <SourceContent
             start={entry.range[0]}
             end={entry.range[1]}
